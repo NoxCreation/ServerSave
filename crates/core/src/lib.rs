@@ -1,0 +1,26 @@
+//! ServerSave core: everything that is not UI. It has no Tauri dependency, so it can be tested alone.
+pub mod access;
+pub mod agent;
+pub mod certbot;
+pub mod cloud;
+pub mod config;
+pub mod data;
+pub mod docker;
+pub mod engine;
+pub mod error;
+pub mod files;
+pub mod firewall;
+pub mod github;
+pub mod mail;
+pub mod map;
+pub mod monitor;
+pub mod nginx;
+pub mod pg;
+pub mod remote;
+pub mod secrets;
+pub mod space;
+pub mod ssh;
+pub mod store;
+pub mod trivy;
+pub mod updates;
+pub mod work;

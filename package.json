@@ -1,0 +1,32 @@
+{
+  "name": "serversave",
+  "private": true,
+  "version": "0.5.1",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite ui",
+    "build": "tsc -p ui && vite build ui",
+    "test": "node --test ui/src/nginx.test.ts ui/src/mail.test.ts ui/src/monitor.test.ts ui/src/data.test.ts ui/src/github.test.ts ui/src/certbot.test.ts ui/src/access.test.ts ui/src/map.test.ts ui/src/space.test.ts ui/src/updates.test.ts ui/src/trivy.test.ts ui/src/explorer.test.ts",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
